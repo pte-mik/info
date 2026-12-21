@@ -2,3 +2,7 @@ node_modules
 .bookmd/
 build/
 .DS_Store
+# no lockfile: every build takes the newest engine
+bun.lock
+bun.lockb
+package-lock.json

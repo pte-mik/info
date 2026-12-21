@@ -31,7 +31,8 @@ jobs:
       - uses: oven-sh/setup-bun@v2
         with:
           bun-version: '1.4.0'
-      - run: bun install
+      # no lockfile: the newest engine package.json allows (with "latest", the newest one)
+      - run: rm -f bun.lock bun.lockb package-lock.json && bun install
       - run: bun run check
         env:
           # books in private repositories: short-lived read-only tokens, renewed by the registry before each build
