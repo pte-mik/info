@@ -7,10 +7,9 @@
     "dev": "bookmd dev",
     "build": "bookmd build",
     "preview": "bookmd preview",
-    "check": "bookmd check",
-    "test": "bun test ci"
+    "check": "bookmd check"
   },
   "dependencies": {
-    "@atom-forge/bookmd": "^0.1.15"
+    "@atom-forge/bookmd": "^0.5.0"
   }
 }
