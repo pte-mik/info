@@ -13,5 +13,10 @@ books:
   - source: "80163484e365e69819c697cf229ffa6001ed017a@github.com/laborci/books/web-programming-1-hu/book.md"
     version: "1.2"
 branding: "UP FEIT - Computer Science"
+language: "en"
 ---
 # UP FEIT - Computer Science Courses
+
+Course books for computer science students at the **University of Pécs, Faculty of Engineering and Information Technology**.
+
+These books are the reading material for our courses. Use them to prepare for class, to catch up on a topic you missed, or to revise before an exam. Each course has an English and a Hungarian edition, so pick the one that matches the language you study in.
