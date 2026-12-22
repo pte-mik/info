@@ -1,7 +1,7 @@
 ---
 books:
-  - source: "14e029e7a48523752360bb6d86c9286258d95a78@github.com/laborci/books/programming-5-en/book.md"
-    version: "1.1"
+  - source: "199b40a7c8debacbe37822c00ff5f7494637f394@github.com/laborci/books/programming-5-en/book.md"
+    version: "1.2"
   - source: "7c77bf589515b201ec8dcc3dd098e4ceff5d393f@github.com/laborci/books/programming-5-hu/book.md"
     version: "1.2"
   - source: "eb9a8ca8531bec6ec1f4857eb3f360a50c173f0d@github.com/laborci/books/ux-ui-en/book.md"
