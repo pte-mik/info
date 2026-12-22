@@ -10,8 +10,8 @@ books:
     version: "1.0"
   - source: "07512d6cda467d1e1108c34294dcdff3f619eb73@github.com/laborci/books/web-programming-1-en/book.md"
     version: "1.2"
-  - source: "80163484e365e69819c697cf229ffa6001ed017a@github.com/laborci/books/web-programming-1-hu/book.md"
-    version: "1.2"
+  - source: "8884d3b35c8b3d6430f4391a800ca74a04b8332f@github.com/laborci/books/web-programming-1-hu/book.md"
+    version: "1.3"
 branding: "UP FEIT - Computer Science"
 language: "en"
 ---
